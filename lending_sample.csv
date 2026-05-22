@@ -1,0 +1,101 @@
+index,loan_amnt,term,int_rate,installment,grade,emp_title,emp_length,home_ownership,annual_inc,verification_status,loan_status,pymnt_plan,purpose,addr_state,dti,delinq_2yrs,revol_util,application_type,pub_rec_bankruptcies
+13440,8400,60,16.45,206.29,E,"Forester Properties, Inc.",3 years,RENT,40800.0,Source Verified,Charged Off,s,debt_consolidation,CA,19.88,0.0,46.5,Individual,0.0
+17793,2000,36,14.26,68.62,C,Cornell University,5 years,RENT,30123.0,Not Verified,Fully Paid,s,wedding,NY,15.38,1.0,80.0,Individual,0.0
+6513,7200,36,7.49,223.94,A,Intel,5 years,MORTGAGE,157000.0,Verified,Fully Paid,s,credit_card,IL,2.37,0.0,18.0,Individual,0.0
+1536,20000,60,17.27,499.96,D,Lowe's,2 years,RENT,57000.0,Verified,Fully Paid,s,debt_consolidation,CA,22.86,0.0,38.8,Individual,0.0
+8744,13000,36,14.54,447.73,D,Mount Sinai Hospital,5 years,OWN,47000.0,Not Verified,Fully Paid,s,debt_consolidation,NY,23.08,0.0,53.8,Individual,0.0
+14815,15000,60,7.88,188.04,A,Palm Garden Port St. Lucie,8 years,MORTGAGE,78000.0,Not Verified,Fully Paid,s,debt_consolidation,FL,13.68,0.0,16.4,Individual,0.0
+16754,6000,36,7.74,187.32,A,MEDICAL CITY DALLAS HOSPITAL,4 years,MORTGAGE,80000.0,Not Verified,Fully Paid,s,educational,TX,6.75,0.0,16.8,Individual,0.0
+11732,12000,60,13.72,277.49,C,My Gym Children's Fitness Center,3 years,RENT,75000.0,Not Verified,Fully Paid,s,debt_consolidation,NY,6.42,0.0,39.2,Individual,0.0
+18451,11200,36,12.21,373.13,B,Douglass Nissan,< 1 year,RENT,33500.0,Source Verified,Fully Paid,s,debt_consolidation,TX,5.55,0.0,33.4,Individual,0.0
+8248,9600,60,14.91,227.94,D,Chaffey Joint Union High School District,7 years,RENT,59964.0,Verified,Fully Paid,s,debt_consolidation,CA,19.27,0.0,94.7,Individual,0.0
+2347,2000,36,11.71,66.16,B,meraz roofing inc,7 years,RENT,33600.0,Not Verified,Fully Paid,s,debt_consolidation,CA,14.63,0.0,83.7,Individual,0.0
+1085,30000,60,20.89,809.75,F,California Highway Patrol,5 years,MORTGAGE,100000.0,Verified,Charged Off,s,debt_consolidation,CA,24.14,2.0,84.6,Individual,0.0
+14745,2000,60,10.62,43.11,B,,,OWN,4800.0,Not Verified,Fully Paid,s,car,CA,6.0,0.0,82.3,Individual,0.0
+8256,9900,60,14.91,235.06,D,Illinois State Police Forensics Division,1 year,RENT,53000.0,Source Verified,Fully Paid,s,debt_consolidation,IL,20.51,0.0,19.8,Individual,0.0
+18029,10400,36,13.16,351.21,C,source refrigeration,7 years,MORTGAGE,85000.0,Source Verified,Fully Paid,s,debt_consolidation,CA,6.73,1.0,30.7,Individual,0.0
+10014,14000,36,6.92,431.77,A,trinitas medical center,10+ years,RENT,37000.0,Source Verified,Fully Paid,s,credit_card,NJ,24.19,0.0,32.2,Individual,0.0
+2857,19925,36,7.9,623.46,A,Sheridan Health Care Corporation,3 years,MORTGAGE,385000.0,Verified,Fully Paid,s,home_improvement,FL,10.56,0.0,0.1,Individual,0.0
+15574,2400,36,13.11,80.99,C,Revealing Truth Ministries,9 years,MORTGAGE,30000.0,Source Verified,Fully Paid,s,other,FL,8.56,0.0,95.1,Individual,0.0
+10408,15200,60,15.28,363.85,D,BVDM,1 year,RENT,85000.0,Not Verified,Fully Paid,s,credit_card,NY,5.76,0.0,54.7,Individual,0.0
+9114,4000,36,5.79,121.31,A,Crossmark,1 year,RENT,13200.0,Not Verified,Fully Paid,s,debt_consolidation,CA,12.55,0.0,80.5,Individual,0.0
+12144,7000,36,6.91,215.86,A,Melinda Randolph,5 years,RENT,36000.0,Source Verified,Fully Paid,s,vacation,CA,21.23,0.0,56.2,Individual,0.0
+11687,3300,60,12.61,74.43,C,Raycom Media,< 1 year,MORTGAGE,31000.0,Not Verified,Fully Paid,s,major_purchase,TX,20.36,1.0,9.7,Individual,0.0
+2555,10000,36,8.9,317.54,A,Schneider Electric,6 years,MORTGAGE,60000.0,Not Verified,Fully Paid,s,home_improvement,CA,13.54,1.0,71.7,Individual,0.0
+3703,1200,36,9.91,38.67,B,Heritage Bank of Commerce,< 1 year,RENT,34000.0,Source Verified,Charged Off,s,moving,CA,9.18,0.0,78.6,Individual,0.0
+2677,7000,36,6.62,214.93,A,State of California,3 years,RENT,67752.0,Not Verified,Fully Paid,s,debt_consolidation,CA,15.62,0.0,16.6,Individual,0.0
+17501,2700,36,7.4,83.86,A,Boeing Company,10+ years,MORTGAGE,99900.0,Verified,Fully Paid,s,major_purchase,CA,0.18,0.0,2.0,Individual,0.0
+10854,18000,36,6.54,552.01,A,County of Orange,10+ years,MORTGAGE,110000.0,Source Verified,Fully Paid,s,debt_consolidation,CA,3.77,0.0,41.8,Individual,0.0
+6550,4000,36,5.99,121.67,A,Amphastar,1 year,RENT,35000.0,Source Verified,Fully Paid,s,other,CA,3.12,0.0,3.5,Individual,0.0
+16588,10000,36,14.26,343.06,C,INC CORPORATE SERVICE,3 years,RENT,65000.0,Not Verified,Fully Paid,s,debt_consolidation,NY,3.42,1.0,47.4,Individual,0.0
+5457,23500,60,13.49,540.62,C,Claim Jumper (owned by Landrys Inc.),10+ years,MORTGAGE,68000.0,Source Verified,Fully Paid,s,debt_consolidation,CA,10.78,0.0,71.9,Individual,0.0
+937,10000,36,12.42,334.16,B,HK ,< 1 year,RENT,40000.0,Not Verified,Fully Paid,s,debt_consolidation,NY,8.55,0.0,75.4,Individual,0.0
+19303,7500,36,12.22,193.26,C,"New Hope Community, Inc.",8 years,MORTGAGE,55000.0,Not Verified,Fully Paid,s,credit_card,NY,14.84,0.0,89.6,Individual,0.0
+3895,8000,36,5.42,241.28,A,Honeywell,,MORTGAGE,79200.0,Verified,Fully Paid,s,home_improvement,FL,22.71,0.0,7.3,Individual,0.0
+5006,18825,60,16.49,462.71,D,international paper,7 years,RENT,30000.0,Source Verified,Fully Paid,s,debt_consolidation,CA,18.96,0.0,72.6,Individual,0.0
+18539,6000,36,9.63,192.57,A,Intel,< 1 year,RENT,71599.0,Verified,Fully Paid,s,other,CA,9.49,0.0,3.6,Individual,0.0
+13618,8500,60,10.38,182.2,B,mount sinai hospital,9 years,MORTGAGE,72000.0,Verified,Fully Paid,s,car,IL,0.33,0.0,0.8,Individual,0.0
+18402,10000,36,11.58,330.14,B,Marcum & Kliegman,1 year,OWN,62000.0,Not Verified,Fully Paid,s,debt_consolidation,NY,24.62,0.0,57.4,Individual,0.0
+3740,10000,36,6.62,307.04,A,,3 years,RENT,74000.0,Source Verified,Fully Paid,s,credit_card,CA,17.11,0.0,39.9,Individual,0.0
+439,11000,36,9.91,354.48,B,texas health-Presbyterian hospital,5 years,MORTGAGE,74000.0,Not Verified,Fully Paid,s,wedding,TX,18.24,0.0,81.6,Individual,0.0
+18357,7200,36,14.42,247.56,D,"English + Associates Architects, Inc.",< 1 year,MORTGAGE,53000.0,Verified,Fully Paid,s,debt_consolidation,TX,13.86,1.0,54.5,Individual,0.0
+16165,7500,36,12.73,251.75,C,FaulknerUSA,< 1 year,RENT,45000.0,Not Verified,Fully Paid,s,debt_consolidation,TX,17.28,0.0,71.5,Individual,0.0
+18133,2400,36,9.32,76.68,A,Silicon Valley Bank,1 year,RENT,40000.0,Not Verified,Fully Paid,s,credit_card,CA,9.0,0.0,69.2,Individual,0.0
+5450,15000,36,5.99,456.27,A,"Ektron, Inc.",2 years,MORTGAGE,128148.0,Source Verified,Fully Paid,s,credit_card,TX,8.47,0.0,28.8,Individual,0.0
+9947,13300,36,7.66,414.7,A,Betancourt Nutrition,2 years,RENT,33000.0,Verified,Fully Paid,s,debt_consolidation,FL,19.27,0.0,41.0,Individual,0.0
+14492,24000,36,10.25,777.24,B,"Anelli Xavier, PC",2 years,RENT,80000.0,Verified,Fully Paid,s,debt_consolidation,NY,18.63,0.0,40.1,Individual,0.0
+8049,7800,60,10.0,165.73,B,United Celebral Paulsy Assoc,10+ years,RENT,52656.0,Verified,Fully Paid,s,medical,NY,7.7,0.0,0.0,Individual,0.0
+4414,6000,36,7.49,186.61,A,Fisk Industries,6 years,RENT,56000.0,Source Verified,Fully Paid,s,other,NY,10.03,0.0,14.0,Individual,0.0
+323,5000,36,10.65,162.87,B,Univeristy of Phoenix,1 year,OWN,44475.0,Not Verified,Fully Paid,s,credit_card,CA,17.11,0.0,70.4,Individual,0.0
+1912,14000,60,18.64,360.41,E,Skechers,6 years,RENT,65000.0,Source Verified,Fully Paid,s,debt_consolidation,CA,8.46,0.0,70.5,Individual,0.0
+16169,18000,36,14.22,617.12,C,Cembre,7 years,MORTGAGE,69000.0,Verified,Fully Paid,s,debt_consolidation,NJ,17.57,0.0,57.8,Individual,0.0
+3512,20000,36,15.27,695.96,C,St.Ann's Community,6 years,MORTGAGE,90000.0,Verified,Charged Off,s,debt_consolidation,NY,13.6,0.0,74.1,Individual,0.0
+13356,2000,36,11.49,65.95,B,Wcities.com,2 years,RENT,30000.0,Source Verified,Fully Paid,s,major_purchase,CA,2.44,0.0,16.7,Individual,0.0
+13311,8650,36,11.49,285.21,B,El Monte RV,5 years,RENT,69000.0,Not Verified,Fully Paid,s,credit_card,CA,4.66,0.0,81.4,Individual,0.0
+14875,25000,36,16.07,879.8,D,Kim Lighting,10+ years,RENT,134000.0,Verified,Fully Paid,s,debt_consolidation,CA,23.18,0.0,89.0,Individual,0.0
+18392,4500,36,9.32,143.77,A,Nash Inc,10+ years,MORTGAGE,101400.0,Not Verified,Fully Paid,s,major_purchase,FL,6.86,1.0,5.0,Individual,0.0
+14652,18000,60,18.67,304.61,F,Amtrak,3 years,RENT,65000.0,Verified,Charged Off,s,debt_consolidation,NJ,17.34,0.0,73.9,Individual,0.0
+9596,9000,36,14.91,311.6,D,Homer C.Gow & Sons Inc.,10+ years,OWN,63000.0,Verified,Fully Paid,s,home_improvement,NY,17.16,0.0,62.3,Individual,0.0
+4681,21600,36,10.59,670.43,B,All American Asphalt,10+ years,MORTGAGE,108000.0,Verified,Fully Paid,s,major_purchase,CA,9.4,0.0,42.3,Individual,0.0
+8815,22400,60,14.17,523.19,C,"Weston Solutions, Inc.",5 years,MORTGAGE,95000.0,Verified,Fully Paid,s,debt_consolidation,CA,12.8,0.0,66.8,Individual,0.0
+9533,6000,36,10.37,194.65,B,powerTV Media LLC,3 years,RENT,30000.0,Source Verified,Fully Paid,s,major_purchase,CA,10.44,0.0,65.5,Individual,0.0
+11064,5000,60,15.57,120.46,D,Dr. Kent Sieboldt,2 years,RENT,19760.0,Source Verified,Fully Paid,s,debt_consolidation,FL,12.15,0.0,41.3,Individual,0.0
+4326,12000,36,10.99,392.81,B,Hewins Financial Advisors,2 years,RENT,54000.0,Source Verified,Fully Paid,s,debt_consolidation,CA,20.56,0.0,69.2,Individual,0.0
+10947,8000,60,9.99,169.94,B,MEDISCAN,6 years,MORTGAGE,75000.0,Source Verified,Fully Paid,s,home_improvement,CA,4.99,1.0,12.6,Individual,0.0
+7347,12375,60,18.79,319.59,E,VRC Investigations,< 1 year,RENT,36000.0,Source Verified,Fully Paid,s,debt_consolidation,NJ,20.03,2.0,63.2,Individual,0.0
+14760,3700,60,16.45,90.87,E,Dallas Area Rapid Transit,2 years,RENT,50001.0,Not Verified,Charged Off,s,other,TX,21.73,0.0,79.8,Individual,0.0
+17937,1000,36,12.53,33.47,B,Home Depot,6 years,MORTGAGE,26650.0,Verified,Fully Paid,s,credit_card,TX,21.12,2.0,44.1,Individual,0.0
+9419,4800,36,7.29,148.85,A,,,OWN,12000.0,Not Verified,Fully Paid,s,car,TX,1.5,1.0,4.3,Individual,0.0
+8249,5000,60,10.0,106.24,B,Aerospace Technolgies Group,< 1 year,RENT,48000.0,Source Verified,Fully Paid,s,car,FL,9.28,1.0,16.7,Individual,0.0
+5260,2000,36,11.99,66.42,B,Wesco Aircraft,5 years,MORTGAGE,64800.0,Not Verified,Fully Paid,s,credit_card,CA,5.81,0.0,69.3,Individual,0.0
+9069,10000,36,5.42,301.6,A,Barnes and Noble,4 years,RENT,36396.0,Not Verified,Fully Paid,s,debt_consolidation,CA,12.59,0.0,14.0,Individual,0.0
+13793,1000,36,14.72,34.53,C,De La Rue North America Inc.,6 years,MORTGAGE,74000.0,Not Verified,Charged Off,s,medical,TX,23.43,0.0,73.5,Individual,0.0
+19624,10000,36,9.45,320.1,B,Accenture,< 1 year,RENT,94000.0,Not Verified,Fully Paid,s,debt_consolidation,NY,7.44,0.0,43.6,Individual,
+7559,1650,60,18.79,42.62,E,Hudson News Corp.,4 years,RENT,23000.0,Source Verified,Fully Paid,s,debt_consolidation,FL,2.45,0.0,52.3,Individual,0.0
+13734,2500,36,7.88,78.21,A,wcch,2 years,MORTGAGE,33996.0,Not Verified,Charged Off,s,home_improvement,NY,14.51,0.0,45.3,Individual,0.0
+6648,11200,36,11.99,371.95,B,Accenture,2 years,RENT,87500.0,Verified,Fully Paid,s,debt_consolidation,TX,19.01,0.0,89.5,Individual,0.0
+4069,20000,60,10.99,313.57,B,Fairchild Semiconductor,3 years,MORTGAGE,162000.0,Verified,Fully Paid,s,debt_consolidation,CA,8.64,0.0,57.6,Individual,0.0
+10000,4500,36,13.43,152.56,C,Elan Pharma via Bayside Solutions,1 year,RENT,138000.0,Not Verified,Fully Paid,s,car,CA,1.23,0.0,54.3,Individual,0.0
+1531,7500,36,16.77,266.54,D,Northrop Grumman,2 years,RENT,120000.0,Verified,Fully Paid,s,debt_consolidation,CA,12.84,0.0,98.0,Individual,0.0
+19433,7500,36,11.03,166.23,C,touch 99corp,10+ years,RENT,90000.0,Not Verified,Fully Paid,s,debt_consolidation,CA,17.71,0.0,86.0,Individual,0.0
+14781,3600,60,15.7,86.98,D,verizon wireless,5 years,RENT,38004.0,Verified,Charged Off,s,debt_consolidation,NY,22.89,0.0,59.9,Individual,0.0
+9878,13000,36,7.29,403.13,A,National Government Services,3 years,MORTGAGE,46500.0,Not Verified,Fully Paid,s,debt_consolidation,NY,14.76,0.0,35.8,Individual,0.0
+13515,3000,36,7.88,93.85,A,"VENTURE MECHANICAL, INC.",3 years,MORTGAGE,67500.0,Source Verified,Fully Paid,s,car,TX,5.4,1.0,5.6,Individual,1.0
+5349,11000,36,7.49,342.12,A,Target Stores,10+ years,MORTGAGE,82500.0,Verified,Fully Paid,s,home_improvement,TX,12.76,0.0,36.1,Individual,0.0
+3482,12000,60,17.58,301.99,D,Riverside Community Hospital,5 years,MORTGAGE,102000.0,Verified,Fully Paid,s,debt_consolidation,CA,19.46,0.0,65.9,Individual,0.0
+14994,7800,36,7.88,244.0,A,Edelman,1 year,RENT,100000.0,Not Verified,Fully Paid,s,debt_consolidation,CA,15.46,0.0,83.3,Individual,0.0
+17445,8000,36,15.65,279.89,D,"Titmouse, Inc.",< 1 year,RENT,46000.0,Verified,Fully Paid,s,other,CA,7.43,0.0,60.9,Individual,0.0
+4981,6000,36,8.49,189.38,A,Bank of America,3 years,RENT,70000.0,Source Verified,Fully Paid,s,moving,FL,8.93,0.0,0.0,Individual,0.0
+12062,2650,60,9.99,56.3,B,,,RENT,29700.0,Not Verified,Fully Paid,s,major_purchase,FL,16.07,0.0,77.2,Individual,0.0
+7067,13475,60,11.49,296.29,B,,,MORTGAGE,45000.0,Verified,Fully Paid,s,major_purchase,FL,14.59,1.0,56.8,Individual,0.0
+12268,5400,60,7.88,109.19,A,Quality Vision International,8 years,MORTGAGE,39900.0,Not Verified,Fully Paid,s,home_improvement,NY,8.25,0.0,11.4,Individual,0.0
+9771,10000,60,11.11,217.98,B,Target,9 years,OWN,43000.0,Verified,Fully Paid,s,debt_consolidation,CA,11.72,0.0,39.7,Individual,1.0
+16325,15000,36,11.36,493.67,B,Michael Page International,2 years,RENT,50000.0,Not Verified,Fully Paid,s,credit_card,NY,4.1,0.0,21.2,Individual,0.0
+19629,15000,36,10.39,486.76,B,Cj Ink Publications,10+ years,MORTGAGE,108000.0,Not Verified,Fully Paid,s,home_improvement,TX,8.92,0.0,20.0,Individual,
+17951,6000,36,12.87,201.8,C,Limited Brands,< 1 year,RENT,65004.0,Verified,Fully Paid,s,wedding,NJ,13.09,0.0,38.5,Individual,0.0
+17939,20000,36,16.0,703.15,D,LCG Corporation,2 years,RENT,60000.0,Not Verified,Fully Paid,s,small_business,CA,15.9,0.0,42.9,Individual,0.0
+352,14125,36,7.9,441.98,A,Costco,5 years,RENT,32000.0,Source Verified,Fully Paid,s,debt_consolidation,TX,22.54,0.0,60.8,Individual,0.0
+10407,9600,36,5.79,291.14,A,Mealey's Furniture,3 years,OWN,39000.0,Source Verified,Fully Paid,s,home_improvement,NJ,7.14,0.0,16.5,Individual,0.0
+1283,11600,60,14.27,271.54,C,Henry Schein,8 years,MORTGAGE,35000.0,Verified,Fully Paid,s,debt_consolidation,FL,23.21,0.0,82.6,Individual,0.0
+12397,20000,60,13.23,457.42,C,Target,6 years,RENT,110000.0,Verified,Charged Off,s,debt_consolidation,NY,23.98,0.0,70.3,Individual,0.0
+16123,15000,36,11.36,493.67,B,USDC,10+ years,MORTGAGE,98132.0,Not Verified,Fully Paid,s,other,FL,24.24,0.0,78.1,Individual,0.0
